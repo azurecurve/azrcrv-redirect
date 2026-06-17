@@ -1,63 +1,192 @@
-table.azrcrv-r{
+/* ============================================================
+   Redirects Table
+   ============================================================ */
+
+table.azrcrv-r {
 	width: 100%;
+	border-collapse: collapse;
 }
+
 table.azrcrv-r thead tr th {
 	background-color: #007fff;
-	color: #FFF;
+	color: #fff;
 	font-weight: 900;
-	padding: 4px;
-}
-table.azrcrv-r thead tr th:nth-child(1), table.azrcrv-r tbody tr td:nth-child(1) {
+	padding: 6px 8px;
 	text-align: left;
+	white-space: nowrap;
 }
-table.azrcrv-r thead tr th:nth-child(2) {
-	text-align: center;
-	padding: 0 6px;
+
+table.azrcrv-r thead tr th.sortable {
+	cursor: pointer;
+	user-select: none;
 }
+
+table.azrcrv-r thead tr th.sortable:hover {
+	background-color: #005ec7;
+}
+
+table.azrcrv-r thead tr th .sort-indicator {
+	font-size: 0.8em;
+}
+
+table.azrcrv-r tbody tr td {
+	padding: 5px 8px;
+	vertical-align: middle;
+}
+
+table.azrcrv-r tbody tr:nth-child(odd) td {
+	background-color: #f9f9f9;
+}
+
+table.azrcrv-r tbody tr:hover td {
+	background-color: #eaf4ff;
+}
+
+/* Count column */
+table.azrcrv-r thead tr th:nth-child(2),
 table.azrcrv-r tbody tr td:nth-child(2) {
 	text-align: center;
-	background-color: #d7ebff;
-	padding: 0 6px;
+	width: 80px;
 }
-table.azrcrv-r thead tr th:nth-child(3), table.azrcrv-r tbody tr td:nth-child(3) {
+
+/* Last Redirect column */
+table.azrcrv-r thead tr th:nth-child(3),
+table.azrcrv-r tbody tr td:nth-child(3) {
 	text-align: center;
 	width: 120px;
 }
-table.azrcrv-r thead tr th:nth-child(4) {
-	text-align: center;
-	padding: 0 6px;
-}
+
+/* Status column */
+table.azrcrv-r thead tr th:nth-child(4),
 table.azrcrv-r tbody tr td:nth-child(4) {
 	text-align: center;
-	background-color: #d7ebff;
-	padding: 0 6px;
+	width: 90px;
 }
-table.azrcrv-r thead tr th:nth-child(5), table.azrcrv-r tbody tr td:nth-child(5) {
+
+/* Type column */
+table.azrcrv-r thead tr th:nth-child(5),
+table.azrcrv-r tbody tr td:nth-child(5) {
 	text-align: center;
-	width: 120px;
+	width: 110px;
 }
-table.azrcrv-r thead tr th:nth-child(6) {
-	text-align: left;
-	padding: 0 6px;
-}
-table.azrcrv-r tbody tr td:nth-child(6) {
-	text-align: left;
-	background-color: #d7ebff;
-	padding: 0 6px;
-}
-table.azrcrv-r thead tr th:nth-child(7), table.azrcrv-r tbody tr td:nth-child(7) {
+
+/* Actions column */
+table.azrcrv-r thead tr th:nth-child(7),
+table.azrcrv-r tbody tr td:nth-child(7) {
 	text-align: center;
-	width: 130px;
+	width: 100px;
 }
-table.azrcrv-r tbody tr td.azrcrv-r-enabled{
+
+/* Status cell colours */
+table.azrcrv-r tbody tr td.azrcrv-r-enabled {
 	background-color: #aae4bd;
+	font-weight: 600;
 }
-table.azrcrv-r tbody tr td.azrcrv-r-disabled{
+
+table.azrcrv-r tbody tr td.azrcrv-r-disabled {
 	background-color: #e4aab4;
+	font-weight: 600;
 }
-div.azrcrv-r-pagination{
-	font-size: 1.2em;
-	width: 100%;
-	text-align: center;
-	padding: 6px 0;
+
+/* ============================================================
+   Search & Filter Controls
+   ============================================================ */
+
+#azrcrv-r-table-controls {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin: 12px 0;
+}
+
+#azrcrv-r-search {
+	min-width: 260px;
+	padding: 4px 8px;
+	font-size: 0.95em;
+}
+
+#azrcrv-r-filter-status,
+#azrcrv-r-filter-type {
+	padding: 4px 6px;
+	font-size: 0.95em;
+}
+
+#azrcrv-r-result-count {
+	color: #666;
+	font-size: 0.9em;
+	margin-left: auto;
+}
+
+/* ============================================================
+   Action buttons in the table
+   ============================================================ */
+
+.azrcrv-r-actions {
+	white-space: nowrap;
+}
+
+.azrcrv-r-action-form {
+	display: inline-block;
+	margin: 0;
+	padding: 0;
+}
+
+.azrcrv-r-action-btn {
+	background: none;
+	border: none;
+	padding: 2px;
+	cursor: pointer;
+	vertical-align: middle;
+	line-height: 1;
+}
+
+.azrcrv-r-action-btn img {
+	display: block;
+	width: 20px;
+	height: 20px;
+}
+
+/* ============================================================
+   Add / Edit form
+   ============================================================ */
+
+#azrcrv-r-mr-wrap {
+	max-width: 1200px;
+}
+
+#azrcrv-r-mr-form {
+	margin-bottom: 24px;
+}
+
+.azrcrv-r-form-table th {
+	width: 180px;
+}
+
+/* ============================================================
+   Export / Import panels
+   ============================================================ */
+
+#azrcrv-r-export-import {
+	margin-top: 28px;
+	border-top: 1px solid #ddd;
+	padding-top: 16px;
+}
+
+#azrcrv-r-export-import-panels {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 24px;
+}
+
+.azrcrv-r-export-import-panel {
+	flex: 1 1 320px;
+	background: #f9f9f9;
+	border: 1px solid #e0e0e0;
+	border-radius: 4px;
+	padding: 16px 20px;
+}
+
+.azrcrv-r-export-import-panel h3 {
+	margin-top: 0;
 }
