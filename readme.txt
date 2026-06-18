@@ -33,6 +33,9 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 # Changelog
 
+### [Version 2.0.1](https://github.com/azurecurve/azrcrv-redirect/releases/v2.0.1)
+ * Flip order of Redirects menu in admin.
+
 ### [Version 2.0.0](https://github.com/azurecurve/azrcrv-redirect/releases/v2.0.0)
  * Restructured plugin to match current azurecurve plugin architecture (namespacing, includes/ split, assets/).
  * Migrated azurecurve plugin menu to shared azurecurve-menu-* implementation (Menu Version 3.0).

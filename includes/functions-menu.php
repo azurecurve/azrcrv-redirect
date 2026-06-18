@@ -18,30 +18,30 @@ function create_admin_menu() {
 		esc_html__( 'Redirect', 'azrcrv-r' ),
 		esc_html__( 'Redirect', 'azrcrv-r' ),
 		'manage_options',
-		PLUGIN_HYPHEN,
-		__NAMESPACE__ . '\\display_options',
+		PLUGIN_HYPHEN . '-mr',
+		__NAMESPACE__ . '\\display_manage_redirects',
 		'dashicons-migrate',
 		50
 	);
 
-	// Settings submenu (mirrors the top-level page).
-	add_submenu_page(
-		PLUGIN_HYPHEN,
-		esc_html__( 'Redirect Settings', 'azrcrv-r' ),
-		esc_html__( 'Settings', 'azrcrv-r' ),
-		'manage_options',
-		PLUGIN_HYPHEN,
-		__NAMESPACE__ . '\\display_options'
-	);
-
 	// Manage Redirects submenu.
 	add_submenu_page(
-		PLUGIN_HYPHEN,
+		PLUGIN_HYPHEN . '-mr',
 		esc_html__( 'Manage Redirects', 'azrcrv-r' ),
 		esc_html__( 'Manage Redirects', 'azrcrv-r' ),
 		'manage_options',
 		PLUGIN_HYPHEN . '-mr',
 		__NAMESPACE__ . '\\display_manage_redirects'
+	);
+
+	// Settings submenu (mirrors the top-level page).
+	add_submenu_page(
+		PLUGIN_HYPHEN . '-mr',
+		esc_html__( 'Redirect Settings', 'azrcrv-r' ),
+		esc_html__( 'Settings', 'azrcrv-r' ),
+		'manage_options',
+		PLUGIN_HYPHEN,
+		__NAMESPACE__ . '\\display_options'
 	);
 
 	// Entry under the shared azurecurve menu.
