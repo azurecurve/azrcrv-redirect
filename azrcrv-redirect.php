@@ -3,9 +3,9 @@
  * ------------------------------------------------------------------------------
  * Plugin Name:		Redirect
  * Description:		Redirect URIs with a 301 (permanent) or 302 (temporary) redirect.
- * Version:			2.0.1
+ * Version:			2.0.2
  * Requires CP:		1.0
- * Requires PHP:	7.4
+ * Requires PHP:	8.2
  * Author:			azurecurve
  * Author URI:		https://development.azurecurve.co.uk/classicpress-plugins/
  * Plugin URI:		https://development.azurecurve.co.uk/classicpress-plugins/redirect/
