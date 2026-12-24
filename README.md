@@ -28,17 +28,21 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 ## Changelog
 
-### [Version 2.0.2](https://github.com/azurecurve/azrcrv-redirect/releases/v2.0.2)
+### [Version 2.0.3](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v2.0.3)
+
+* Update UpdateClient.class.php to 2.6.0.
+
+### [Version 2.0.2](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v2.0.2)
 
 * Update readme.md and remove readme.txt (not required for ClassicPress).
 * Update azurecurve menu.
 * Remove last traces of jQuery to avoid deprecation notices.
 
-### [Version 2.0.1](https://github.com/azurecurve/azrcrv-redirect/releases/v2.0.1)
+### [Version 2.0.1](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v2.0.1)
 
 * Flip order of Redirects menu in admin.
 
-### [Version 2.0.0](https://github.com/azurecurve/azrcrv-redirect/releases/v2.0.0)
+### [Version 2.0.0](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v2.0.0)
 
 * Restructured plugin to match current azurecurve plugin architecture (namespacing, includes/ split, assets/).
 * Migrated azurecurve plugin menu to shared azurecurve-menu-* implementation (Menu Version 3.0).
@@ -49,68 +53,68 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 * Updated Domain Path from /languages to /assets/languages.
 * Upgrade UpdateClient library.
 
-### [Version 1.0.13](https://github.com/azurecurve/azrcrv-redirect/releases/v1.0.13)
+### [Version 1.0.13](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v1.0.13)
 
 * Update plugin header for compatibility with ClasssicPress v2.
 
-### [Version 1.0.12](https://github.com/azurecurve/azrcrv-redirect/releases/v1.0.12)
+### [Version 1.0.12](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v1.0.12)
 
 * Update plugin header and readme for compatibility with ClassicPress Directory v2.
 * Update Update Manager to version 2.5.0.
 
-### [Version 1.0.11](https://github.com/azurecurve/azrcrv-redirect/releases/v1.0.11)
+### [Version 1.0.11](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v1.0.11)
 
 * Fix bug with saving/display of destination URis including ascii codes for colons.
 
-### [Version 1.0.10](https://github.com/azurecurve/azrcrv-redirect/releases/v1.0.10)
+### [Version 1.0.10](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v1.0.10)
 
 * Update readme file for compatibility with ClassicPress Directory.
 * Fix bug with redirect count not being updated.
 
-### [Version 1.0.9](https://github.com/azurecurve/azrcrv-redirect/releases/v1.0.9)
+### [Version 1.0.9](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v1.0.9)
 
 * Update readme files.
 * Update language template.
 * Fix bug with azurecurve menu.
 
-### [Version 1.0.8](https://github.com/azurecurve/azrcrv-redirect/releases/v1.0.8)
+### [Version 1.0.8](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v1.0.8)
 
 * Fix bug with invalid table name.
 
-### [Version 1.0.7](https://github.com/azurecurve/azrcrv-redirect/releases/v1.0.7)
+### [Version 1.0.7](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v1.0.7)
 
 * Fix bug with prepare of query statement on manage redirect page.
 
-### [Version 1.0.6](https://github.com/azurecurve/azrcrv-redirect/releases/v1.0.6)
+### [Version 1.0.6](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v1.0.6)
 
 * Standardise prepare and query statements.
 
-### [Version 1.0.5](https://github.com/azurecurve/azrcrv-redirect/releases/v1.0.5)
+### [Version 1.0.5](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v1.0.5)
 
 * Fix incorrect commit.
 
-### [Version 1.0.4](https://github.com/azurecurve/azrcrv-redirect/releases/v1.0.4)
+### [Version 1.0.4](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v1.0.4)
 
 * Improve security.
 * Change text domain to ensure uniqueness.
 * Standardise code.
 
-### [Version 1.0.3](https://github.com/azurecurve/azrcrv-redirect/releases/v1.0.3)
+### [Version 1.0.3](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v1.0.3)
 
 * Replace use of wp_redirect with wp_safe_redirect for internal redirects
 * Improve sanitisation and escaping.
 
-### [Version 1.0.2](https://github.com/azurecurve/azrcrv-redirect/releases/v1.0.2)
+### [Version 1.0.2](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v1.0.2)
 
 * Fix issues with security (escaping and sanitizing).
 
-### [Version 1.0.1](https://github.com/azurecurve/azrcrv-redirect/releases/v1.0.1)
+### [Version 1.0.1](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v1.0.1)
 
 * Fix banner width.
 * Fix issues with security (escaping and sanitizing).
 * Fix issues with translation function calls.
 
-### [Version 1.0.0](https://github.com/azurecurve/azrcrv-redirect/releases/v1.0.0)
+### [Version 1.0.0](https://github.com/azurecurve/azrcrv-redirect/releases/tag/v1.0.0)
 
 * Initial release.
 

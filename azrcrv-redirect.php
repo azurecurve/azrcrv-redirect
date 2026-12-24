@@ -3,7 +3,7 @@
  * ------------------------------------------------------------------------------
  * Plugin Name:		Redirect
  * Description:		Redirect URIs with a 301 (permanent) or 302 (temporary) redirect.
- * Version:			2.0.2
+ * Version:			2.0.3
  * Requires CP:		1.0
  * Requires PHP:	8.2
  * Author:			azurecurve
